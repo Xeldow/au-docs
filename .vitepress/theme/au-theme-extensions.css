@@ -1,0 +1,650 @@
+/* Anotheru 站点主题扩展：统一映射主题变量并定制双风格四套外观 */
+
+:root,
+:root:where(:lang(zh)),
+.dark,
+html[data-au-theme],
+html.dark[data-au-theme],
+html[data-au-theme="journal-light"],
+html[data-au-theme="journal-dark"],
+html.dark[data-au-theme="journal-dark"],
+html[data-au-theme="tech-light"],
+html[data-au-theme="tech-dark"],
+html.dark[data-au-theme="tech-dark"] {
+  /* 字体（全本地字体栈，不依赖外链） */
+  --vp-font-family-base: var(--au-font-sans);
+  --vp-font-family-mono: var(--au-font-mono);
+
+  /* 画布与表面 */
+  --vp-c-bg: var(--au-surface-canvas);
+  --vp-c-bg-alt: var(--au-surface-panel);
+  --vp-c-bg-elv: var(--au-surface-card);
+  --vp-c-bg-soft: var(--au-surface-surface2);
+  --vp-c-neutral: var(--au-text-primary);
+  --vp-c-neutral-inverse: var(--au-surface-card);
+
+  /* 文本层级 */
+  --vp-c-text-1: var(--au-ink);
+  --vp-c-text-2: var(--au-sub);
+  --vp-c-text-3: var(--au-faint);
+
+  /* 边框与分割线 */
+  --vp-c-border: var(--au-border-strong);
+  --vp-c-divider: var(--au-border-subtle);
+  --vp-c-gutter: var(--au-border-subtle);
+
+  /* 灰阶与默认态 */
+  --vp-c-gray-1: var(--au-border-divider);
+  --vp-c-gray-2: var(--au-border-strong);
+  --vp-c-gray-3: var(--au-surface-pill);
+  --vp-c-gray-soft: var(--au-surface-surface2);
+  --vp-c-default-1: var(--au-border-divider);
+  --vp-c-default-2: var(--au-surface-pill);
+  --vp-c-default-3: var(--au-surface-surface2);
+  --vp-c-default-soft: var(--au-surface-pill);
+
+  /* 品牌主色与语义色 */
+  --vp-c-brand-1: var(--au-accent);
+  --vp-c-brand-2: var(--au-accent-hover);
+  --vp-c-brand-3: var(--au-accent);
+  --vp-c-brand-soft: var(--au-accent-soft);
+  --vp-c-brand: var(--au-accent);
+
+  --vp-c-tip-1: var(--au-accent-primary-ink);
+  --vp-c-tip-2: var(--au-accent-primary);
+  --vp-c-tip-3: var(--au-accent-primary);
+  --vp-c-tip-soft: var(--au-accent-primary-soft);
+
+  --vp-c-note-1: var(--au-info);
+  --vp-c-note-2: var(--au-accent-info);
+  --vp-c-note-3: var(--au-accent-info);
+  --vp-c-note-soft: var(--au-info-soft);
+
+  --vp-c-success-1: var(--au-ok);
+  --vp-c-success-2: var(--au-accent-primary);
+  --vp-c-success-3: var(--au-accent-primary);
+  --vp-c-success-soft: var(--au-ok-soft);
+
+  --vp-c-important-1: var(--au-biz);
+  --vp-c-important-2: var(--au-accent-secondary);
+  --vp-c-important-3: var(--au-accent-secondary);
+  --vp-c-important-soft: var(--au-biz-soft);
+
+  --vp-c-warning-1: var(--au-warn);
+  --vp-c-warning-2: var(--au-accent-warning);
+  --vp-c-warning-3: var(--au-accent-warning);
+  --vp-c-warning-soft: var(--au-warn-soft);
+
+  --vp-c-danger-1: var(--au-danger);
+  --vp-c-danger-2: var(--au-accent-danger);
+  --vp-c-danger-3: var(--au-accent-danger);
+  --vp-c-danger-soft: var(--au-danger-soft);
+
+  --vp-c-caution-1: var(--au-danger);
+  --vp-c-caution-2: var(--au-accent-danger);
+  --vp-c-caution-3: var(--au-accent-danger);
+  --vp-c-caution-soft: var(--au-danger-soft);
+
+  /* 按钮 */
+  --vp-button-brand-border: transparent;
+  --vp-button-brand-text: var(--au-on-accent);
+  --vp-button-brand-bg: var(--au-accent);
+  --vp-button-brand-hover-border: transparent;
+  --vp-button-brand-hover-text: var(--au-on-accent);
+  --vp-button-brand-hover-bg: var(--au-accent-hover);
+  --vp-button-brand-active-border: transparent;
+  --vp-button-brand-active-text: var(--au-on-accent);
+  --vp-button-brand-active-bg: var(--au-accent-hover);
+
+  --vp-button-alt-border: var(--au-border-strong);
+  --vp-button-alt-text: var(--au-ink);
+  --vp-button-alt-bg: var(--au-surface-card);
+  --vp-button-alt-hover-border: var(--au-accent);
+  --vp-button-alt-hover-text: var(--au-accent);
+  --vp-button-alt-hover-bg: var(--au-surface-surface2);
+  --vp-button-alt-active-border: var(--au-accent);
+  --vp-button-alt-active-text: var(--au-accent);
+  --vp-button-alt-active-bg: var(--au-accent-soft);
+
+  /* 提示块 */
+  --vp-custom-block-info-border: var(--au-border-strong);
+  --vp-custom-block-info-text: var(--au-ink);
+  --vp-custom-block-info-bg: var(--au-info-soft);
+  --vp-custom-block-info-code-bg: var(--au-surface-card);
+
+  --vp-custom-block-note-border: var(--au-accent-info-mid);
+  --vp-custom-block-note-text: var(--au-ink);
+  --vp-custom-block-note-bg: var(--au-info-soft);
+  --vp-custom-block-note-code-bg: var(--au-surface-card);
+
+  --vp-custom-block-tip-border: var(--au-accent-primary-mid);
+  --vp-custom-block-tip-text: var(--au-ink);
+  --vp-custom-block-tip-bg: var(--au-accent-primary-soft);
+  --vp-custom-block-tip-code-bg: var(--au-surface-card);
+
+  --vp-custom-block-important-border: var(--au-accent-secondary);
+  --vp-custom-block-important-text: var(--au-ink);
+  --vp-custom-block-important-bg: var(--au-biz-soft);
+  --vp-custom-block-important-code-bg: var(--au-surface-card);
+
+  --vp-custom-block-warning-border: var(--au-accent-warning);
+  --vp-custom-block-warning-text: var(--au-ink);
+  --vp-custom-block-warning-bg: var(--au-warn-soft);
+  --vp-custom-block-warning-code-bg: var(--au-surface-card);
+
+  --vp-custom-block-danger-border: var(--au-accent-danger);
+  --vp-custom-block-danger-text: var(--au-ink);
+  --vp-custom-block-danger-bg: var(--au-danger-soft);
+  --vp-custom-block-danger-code-bg: var(--au-surface-card);
+
+  --vp-custom-block-caution-border: var(--au-accent-danger);
+  --vp-custom-block-caution-text: var(--au-ink);
+  --vp-custom-block-caution-bg: var(--au-danger-soft);
+  --vp-custom-block-caution-code-bg: var(--au-surface-card);
+
+  --vp-custom-block-details-border: var(--au-border-strong);
+  --vp-custom-block-details-text: var(--au-ink);
+  --vp-custom-block-details-bg: var(--au-surface-surface2);
+  --vp-custom-block-details-code-bg: var(--au-surface-card);
+
+  /* 代码区 */
+  --vp-code-bg: var(--au-code-bg);
+  --vp-code-color: var(--au-accent);
+  --vp-code-link-color: var(--au-accent);
+  --vp-code-link-hover-color: var(--au-accent-hover);
+  --vp-code-block-bg: var(--au-surface-band);
+  --vp-code-block-color: var(--au-ink);
+  --vp-code-block-divider-color: var(--au-border-subtle);
+  --vp-code-copy-code-bg: var(--au-surface-card);
+  --vp-code-copy-code-hover-bg: var(--au-surface-surface2);
+  --vp-code-copy-code-border-color: var(--au-border-strong);
+  --vp-code-copy-code-hover-border-color: var(--au-accent);
+
+  /* 导航、侧边栏与控件 */
+  --vp-nav-bg-color: color-mix(in srgb, var(--au-surface-canvas) 88%, transparent);
+  --vp-nav-screen-bg-color: var(--au-surface-canvas);
+  --vp-local-nav-bg-color: color-mix(in srgb, var(--au-surface-canvas) 92%, transparent);
+  --vp-sidebar-bg-color: var(--au-sidebar);
+  --vp-backdrop-bg-color: var(--au-surface-scrim);
+  --vp-input-border-color: var(--au-border-input);
+  --vp-input-bg-color: var(--au-surface-input);
+  --vp-input-switch-bg-color: var(--au-control-switch-off);
+
+  /* 阴影层级 */
+  --vp-shadow-1: var(--au-shadow-pill);
+  --vp-shadow-2: var(--au-shadow-chip);
+  --vp-shadow-3: var(--au-shadow-card);
+  --vp-shadow-4: var(--au-shadow-pop);
+  --vp-shadow-5: var(--au-shadow-pop);
+
+  /* 首页主标题渐变 */
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(128deg, var(--au-accent-primary-ink) 0%, var(--au-accent-info-ink) 62%, var(--au-accent-secondary-ink) 100%);
+
+  /* 主题专属扩展派生量 */
+  --au-site-card-radius: var(--au-radius-card);
+  --au-site-canvas-texture: radial-gradient(var(--au-control-paper-dot) 1.15px, transparent 1.15px);
+  --au-site-canvas-texture-size: 20px 20px;
+}
+
+/* 四套外观差异化细节 */
+html[data-au-theme="journal-light"] {
+  --vp-home-hero-name-background: linear-gradient(130deg, var(--au-accent-primary-ink) 0%, var(--au-accent-info-ink) 64%, var(--au-accent-secondary-ink) 100%);
+  --au-site-card-radius: var(--au-radius-card);
+  --au-site-canvas-texture: radial-gradient(var(--au-control-paper-dot) 1.2px, transparent 1.2px);
+  --au-site-canvas-texture-size: 20px 20px;
+}
+
+html[data-au-theme="journal-dark"],
+html.dark[data-au-theme="journal-dark"] {
+  --vp-home-hero-name-background: linear-gradient(130deg, var(--au-accent-primary-ink) 0%, var(--au-accent-warning-ink) 56%, var(--au-accent-secondary-ink) 100%);
+  --vp-nav-bg-color: color-mix(in srgb, var(--au-surface-canvas) 90%, transparent);
+  --vp-local-nav-bg-color: color-mix(in srgb, var(--au-surface-canvas) 94%, transparent);
+  --au-site-card-radius: var(--au-radius-card);
+  --au-site-canvas-texture: radial-gradient(var(--au-control-paper-dot) 1.15px, transparent 1.15px);
+  --au-site-canvas-texture-size: 20px 20px;
+}
+
+html[data-au-theme="tech-light"] {
+  --vp-home-hero-name-background: linear-gradient(125deg, var(--au-accent-primary) 0%, var(--au-accent-info) 58%, var(--au-accent-secondary) 100%);
+  --au-site-card-radius: var(--au-radius-lg);
+  --au-site-canvas-texture: linear-gradient(to right, var(--au-control-paper-dot) 1px, transparent 1px), linear-gradient(to bottom, var(--au-control-paper-dot) 1px, transparent 1px);
+  --au-site-canvas-texture-size: 28px 28px;
+}
+
+html[data-au-theme="tech-dark"],
+html.dark[data-au-theme="tech-dark"] {
+  --vp-home-hero-name-background: linear-gradient(125deg, var(--au-accent-primary-ink) 0%, var(--au-accent-info) 54%, var(--au-accent-secondary-ink) 100%);
+  --vp-nav-bg-color: color-mix(in srgb, var(--au-surface-canvas) 90%, transparent);
+  --vp-local-nav-bg-color: color-mix(in srgb, var(--au-surface-canvas) 94%, transparent);
+  --au-site-card-radius: var(--au-radius-lg);
+  --au-site-canvas-texture: linear-gradient(to right, var(--au-control-paper-dot) 1px, transparent 1px), linear-gradient(to bottom, var(--au-control-paper-dot) 1px, transparent 1px);
+  --au-site-canvas-texture-size: 28px 28px;
+}
+
+/* 画布基底与风格纹理 */
+html {
+  background-color: var(--au-surface-canvas);
+}
+
+body {
+  background-color: transparent;
+  background-image: var(--au-bg-image);
+  background-attachment: fixed;
+  color: var(--au-ink);
+  transition: color var(--au-motion-duration-state) var(--au-motion-easing-state);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: var(--au-site-canvas-texture);
+  background-size: var(--au-site-canvas-texture-size);
+}
+
+/* 顶栏美化 */
+.VPNavBar {
+  transition: background-color var(--au-motion-duration-state) var(--au-motion-easing-state),
+    border-color var(--au-motion-duration-state) var(--au-motion-easing-state);
+}
+
+.VPNavBar:not(.home.top),
+.VPNavBar:not(.home) {
+  backdrop-filter: saturate(140%) blur(12px);
+  -webkit-backdrop-filter: saturate(140%) blur(12px);
+}
+
+.VPNavBarTitle .logo {
+  border-radius: var(--au-radius-xs);
+  box-shadow: var(--au-shadow-pill);
+}
+
+.VPNavBarTitle .title {
+  color: var(--au-ink);
+  font-weight: var(--au-font-weight-bold);
+  letter-spacing: 0.2px;
+}
+
+.VPNavBarMenuLink {
+  font-weight: var(--au-font-weight-medium);
+  transition: color var(--au-motion-duration-press) var(--au-motion-easing-press);
+}
+
+.VPNavBarMenuLink.active,
+.VPNavBarMenuLink:hover {
+  color: var(--au-accent);
+}
+
+/* 风格切换胶囊 */
+.au-style-switch-wrap {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 12px;
+}
+
+.au-style-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 11px 0 9px;
+  border-radius: var(--au-radius-chip);
+  border: 1px solid var(--au-border-strong);
+  background: var(--au-surface-pill);
+  color: var(--au-text-pill);
+  box-shadow: var(--au-shadow-pill);
+  font-family: var(--au-font-sans);
+  font-size: var(--au-font-size-sm);
+  font-weight: var(--au-font-weight-semibold);
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+  transition:
+    border-color var(--au-motion-duration-press) var(--au-motion-easing-press),
+    background-color var(--au-motion-duration-press) var(--au-motion-easing-press),
+    color var(--au-motion-duration-press) var(--au-motion-easing-press),
+    transform var(--au-motion-duration-press) var(--au-motion-easing-press),
+    box-shadow var(--au-motion-duration-press) var(--au-motion-easing-press);
+}
+
+.au-style-switch:hover {
+  border-color: var(--au-accent);
+  background: var(--au-surface-card);
+  color: var(--au-ink);
+  transform: translateY(-1px);
+  box-shadow: var(--au-shadow-chip);
+}
+
+.au-style-switch:active {
+  transform: translateY(0);
+}
+
+.au-style-switch:focus-visible {
+  outline: 2px solid var(--au-border-focus);
+  outline-offset: 2px;
+}
+
+.au-style-switch-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--au-accent);
+  box-shadow: 0 0 0 3px var(--au-accent-soft);
+  flex-shrink: 0;
+}
+
+.au-style-switch-icon {
+  width: 14px;
+  height: 14px;
+  color: var(--au-accent);
+  flex-shrink: 0;
+}
+
+.au-style-switch-text {
+  letter-spacing: 0.2px;
+}
+
+@media (max-width: 767px) {
+  .au-style-switch-wrap {
+    margin-left: 6px;
+  }
+
+  .au-style-switch {
+    height: 28px;
+    padding: 0 9px 0 8px;
+    gap: 5px;
+    font-size: var(--au-font-size-xs);
+  }
+}
+
+/* 首页 Hero 区域 */
+.VPHero .name {
+  letter-spacing: -0.6px;
+}
+
+.VPHero .text {
+  color: var(--au-ink);
+  letter-spacing: -0.4px;
+}
+
+.VPHero .tagline {
+  color: var(--au-sub);
+  margin-top: var(--au-space-s4);
+}
+
+/* 首页特性卡片 */
+.VPFeatures .VPFeature {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--au-border-strong);
+  border-radius: var(--au-site-card-radius);
+  background: var(--au-surface-card);
+  box-shadow: var(--au-shadow-card);
+  transition:
+    transform var(--au-motion-duration-state) var(--au-motion-easing-state),
+    border-color var(--au-motion-duration-state) var(--au-motion-easing-state),
+    box-shadow var(--au-motion-duration-state) var(--au-motion-easing-state),
+    background-color var(--au-motion-duration-state) var(--au-motion-easing-state);
+}
+
+.VPFeatures .VPFeature::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--au-accent) 0%, var(--au-accent-info) 100%);
+  opacity: 0.72;
+  transition: opacity var(--au-motion-duration-state) var(--au-motion-easing-state);
+}
+
+.VPFeatures .VPFeature .box {
+  padding: var(--au-space-s24);
+}
+
+.VPFeatures .VPFeature .title {
+  color: var(--au-ink);
+  font-size: var(--au-font-size-title);
+  font-weight: var(--au-font-weight-bold);
+  transition: color var(--au-motion-duration-press) var(--au-motion-easing-press);
+}
+
+.VPFeatures .VPFeature .details {
+  color: var(--au-sub);
+  font-size: var(--au-font-size-body);
+  line-height: var(--au-hint-line-height);
+}
+
+.VPFeatures .VPFeature.link:hover {
+  transform: translateY(-3px);
+  border-color: var(--au-accent);
+  box-shadow: var(--au-shadow-pop);
+}
+
+.VPFeatures .VPFeature.link:hover::before {
+  opacity: 1;
+}
+
+.VPFeatures .VPFeature.link:hover .title {
+  color: var(--au-accent);
+}
+
+/* 按钮圆角与触感 */
+.VPButton {
+  border-radius: var(--au-radius-chip);
+  font-weight: var(--au-font-weight-semibold);
+  transition:
+    transform var(--au-motion-duration-press) var(--au-motion-easing-press),
+    border-color var(--au-motion-duration-press) var(--au-motion-easing-press),
+    background-color var(--au-motion-duration-press) var(--au-motion-easing-press),
+    color var(--au-motion-duration-press) var(--au-motion-easing-press);
+}
+
+.VPButton:hover {
+  transform: translateY(-1px);
+}
+
+.VPButton:active {
+  transform: translateY(0);
+}
+
+/* 正文容器与阅读层次 */
+.VPDoc .aside-curtain {
+  background: transparent;
+  pointer-events: none;
+}
+
+.VPDocAsideOutline .content {
+  border-left-color: var(--au-border-subtle);
+}
+
+.VPDocAsideOutline .outline-title {
+  color: var(--au-ink);
+}
+
+.vp-doc h1 {
+  color: var(--au-ink);
+  font-weight: var(--au-font-weight-bold);
+  letter-spacing: -0.02em;
+}
+
+.vp-doc h2 {
+  color: var(--au-ink);
+  border-top-color: var(--au-border-subtle);
+  font-weight: var(--au-font-weight-bold);
+}
+
+.vp-doc hr + h2 {
+  border-top: none;
+  padding-top: var(--au-space-s8);
+  margin-top: var(--au-space-s24);
+}
+
+.vp-doc h3,
+.vp-doc h4 {
+  color: var(--au-ink);
+  font-weight: var(--au-font-weight-semibold);
+}
+
+.vp-doc p,
+.vp-doc li {
+  color: var(--au-ink);
+}
+
+.vp-doc strong {
+  color: var(--au-ink);
+  font-weight: var(--au-font-weight-semibold);
+}
+
+.vp-doc a {
+  color: var(--au-accent);
+  text-decoration-color: color-mix(in srgb, var(--au-accent) 45%, transparent);
+}
+
+.vp-doc a:hover {
+  color: var(--au-accent-hover);
+  text-decoration-color: var(--au-accent-hover);
+}
+
+.vp-doc hr {
+  border-top-color: var(--au-border-subtle);
+  margin: var(--au-space-s24) 0;
+}
+
+/* 列表 */
+.vp-doc ul,
+.vp-doc ol {
+  padding-left: 1.35rem;
+}
+
+.vp-doc li::marker {
+  color: var(--au-accent);
+  font-weight: var(--au-font-weight-semibold);
+}
+
+/* 引用块 */
+.vp-doc blockquote {
+  margin: var(--au-space-s18) 0;
+  padding: var(--au-space-s12) var(--au-space-s16);
+  border-left: 3px solid var(--au-accent);
+  border-radius: 0 var(--au-radius-sm) var(--au-radius-sm) 0;
+  background: var(--au-surface-soft);
+  color: var(--au-sub);
+  box-shadow: var(--au-shadow-pill);
+}
+
+.vp-doc blockquote > p {
+  color: var(--au-sub);
+  font-size: var(--au-font-size-md);
+  line-height: 1.7;
+}
+
+/* 提示块 */
+.vp-doc .custom-block {
+  border-radius: var(--au-radius-md);
+  border-width: 1px;
+  border-left-width: 4px;
+  padding: var(--au-space-s14) var(--au-space-s16);
+  box-shadow: var(--au-shadow-pill);
+}
+
+.vp-doc .custom-block .custom-block-title {
+  font-size: var(--au-font-size-body);
+  font-weight: var(--au-font-weight-bold);
+  letter-spacing: 0.2px;
+}
+
+.vp-doc .custom-block.tip .custom-block-title {
+  color: var(--vp-c-tip-1);
+}
+
+.vp-doc .custom-block.info .custom-block-title,
+.vp-doc .custom-block.note .custom-block-title {
+  color: var(--vp-c-note-1);
+}
+
+.vp-doc .custom-block.warning .custom-block-title {
+  color: var(--vp-c-warning-1);
+}
+
+.vp-doc .custom-block.danger .custom-block-title,
+.vp-doc .custom-block.caution .custom-block-title {
+  color: var(--vp-c-danger-1);
+}
+
+.vp-doc .custom-block.important .custom-block-title {
+  color: var(--vp-c-important-1);
+}
+
+/* 表格 */
+.vp-doc table {
+  border-radius: var(--au-radius-md);
+  border: 1px solid var(--au-border-strong);
+  background: var(--au-surface-card);
+  box-shadow: var(--au-shadow-pill);
+}
+
+.vp-doc tr {
+  background-color: var(--au-surface-card);
+  border-top-color: var(--au-border-subtle);
+}
+
+.vp-doc tr:nth-child(2n) {
+  background-color: var(--au-surface-soft);
+}
+
+.vp-doc th {
+  background-color: var(--au-surface-surface2);
+  color: var(--au-ink);
+  border-color: var(--au-border-subtle);
+}
+
+.vp-doc td {
+  color: var(--au-ink);
+  border-color: var(--au-border-subtle);
+}
+
+/* 代码块与行内代码 */
+.vp-doc :not(pre) > code {
+  border-radius: var(--au-radius-xs);
+  border: 1px solid var(--au-border-subtle);
+  background-color: var(--au-code-bg);
+  color: var(--au-accent);
+}
+
+.vp-doc div[class*='language-'] {
+  border-radius: var(--au-radius-md);
+  border: 1px solid var(--au-border-subtle);
+  background-color: var(--au-surface-band);
+}
+
+/* 底部翻页卡片与页脚 */
+.VPDocFooter .pager-link {
+  border-radius: var(--au-radius-md);
+  border-color: var(--au-border-strong);
+  background: var(--au-surface-card);
+  box-shadow: var(--au-shadow-pill);
+  transition:
+    border-color var(--au-motion-duration-press) var(--au-motion-easing-press),
+    transform var(--au-motion-duration-press) var(--au-motion-easing-press),
+    box-shadow var(--au-motion-duration-press) var(--au-motion-easing-press);
+}
+
+.VPDocFooter .pager-link:hover {
+  border-color: var(--au-accent);
+  transform: translateY(-1px);
+  box-shadow: var(--au-shadow-chip);
+}
+
+.VPFooter {
+  background-color: color-mix(in srgb, var(--au-surface-canvas) 92%, transparent);
+  border-top-color: var(--au-border-subtle);
+}
+
+
+

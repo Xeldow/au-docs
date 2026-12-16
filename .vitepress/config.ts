@@ -14,6 +14,23 @@ export default defineConfig({
   head: [
     ['link', { rel: 'icon', href: '/favicon.ico' }],
     ['meta', { name: 'robots', content: 'noindex, nofollow' }],
+    [
+      'script',
+      { id: 'au-theme-init' },
+      `(() => {
+        try {
+          const fam = localStorage.getItem('au-docs-style-family') === 'tech' ? 'tech' : 'journal';
+          const pref = localStorage.getItem('vitepress-theme-appearance') || 'auto';
+          const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          const isDark = !pref || pref === 'auto' ? prefersDark : pref === 'dark';
+          const scheme = isDark ? 'dark' : 'light';
+          const root = document.documentElement;
+          root.setAttribute('data-au-theme-family', fam);
+          root.setAttribute('data-au-theme-scheme', scheme);
+          root.setAttribute('data-au-theme', fam + '-' + scheme);
+        } catch {}
+      })();`,
+    ],
   ],
   themeConfig: {
     logo: '/logo.webp', // 导航栏左上角 logo（圆角版）
