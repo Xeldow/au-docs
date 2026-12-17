@@ -596,8 +596,214 @@ html[data-au-theme="tech-dark"] {
   --au-bar-bg: var(--au-surface-toast);
   --au-bar-ink: #FFFFFF;
 }
+html[data-au-theme="dsh-light"] {
+  color-scheme: light;
+  --au-surface-canvas: #FFFFFF;
+  --au-surface-canvas-tint-a: #F9FAFB;
+  --au-surface-canvas-tint-b: #EDF3FE;
+  --au-surface-band: #F1F3F5;
+  --au-surface-panel: #F5F6F7;
+  --au-surface-card: #FFFFFF;
+  --au-surface-card-warm: #F9FAFB;
+  --au-surface-surface2: #F5F7FA;
+  --au-surface-soft: #F9FAFB;
+  --au-surface-input: #F9FAFB;
+  --au-surface-pill: #F1F3F5;
+  --au-surface-chip: #EDF0F4;
+  --au-surface-toast: rgba(15, 17, 21, 0.9);
+  --au-surface-scrim: rgba(0, 0, 0, 0.24);
+  --au-text-primary: #0F1115;
+  --au-text-secondary: #61666B;
+  --au-text-muted: #81858C;
+  --au-text-on-solid: #FFFFFF;
+  --au-text-on-soft-accent: #4176E6;
+  --au-text-pill: #43454A;
+  --au-border-subtle: #E6E9EE;
+  --au-border-strong: #D5DAE2;
+  --au-border-divider: #C4CAD4;
+  --au-border-highlight: #FFFFFF;
+  --au-border-dashed: #D5DAE2;
+  --au-border-input: #D5DAE2;
+  --au-border-focus: #4176E6;
+  --au-accent-primary: #0F1115;
+  --au-accent-primary-soft: #EDF0F4;
+  --au-accent-primary-soft-alt: #F5F6F7;
+  --au-accent-primary-ink: #0F1115;
+  --au-accent-primary-mid: #353638;
+  --au-accent-warning: #F59E0B;
+  --au-accent-warning-soft: #FEF5E7;
+  --au-accent-warning-soft-alt: #FFFBEB;
+  --au-accent-warning-ink: #B45309;
+  --au-accent-warning-note: #FEF5E7;
+  --au-accent-danger: #DC2626;
+  --au-accent-danger-soft: #FEE2E2;
+  --au-accent-danger-soft-alt: #FEF2F2;
+  --au-accent-danger-ink: #B91C1C;
+  --au-accent-danger-muted: #F87171;
+  --au-accent-info: #4176E6;
+  --au-accent-info-soft: #E4EDFD;
+  --au-accent-info-soft-alt: #EDF3FE;
+  --au-accent-info-ink: #2E5CC4;
+  --au-accent-info-mid: #86AEFE;
+  --au-accent-secondary: #7C3AED;
+  --au-accent-secondary-soft: #EDE9FE;
+  --au-accent-secondary-soft-alt: #F5F3FF;
+  --au-accent-secondary-ink: #6D28D9;
+  --au-control-switch-off: #CFD3D6;
+  --au-control-tab-off: #81858C;
+  --au-control-tab-on-bg: #EDF0F4;
+  --au-control-bar-track: #EBEEF2;
+  --au-control-grip: #CFD3D6;
+  --au-control-paper-dot: rgba(15, 17, 21, 0);
+  --au-control-blob-dot: rgba(15, 17, 21, 0);
+  --au-effect-glow-a: rgba(255, 255, 255, 0);
+  --au-effect-glow-b: rgba(255, 255, 255, 0);
+  --au-effect-shadow-color: rgba(0, 0, 0, 0.05);
+  --au-effect-shadow-ambient: rgba(0, 0, 0, 0.03);
+  --au-effect-shadow-pop: rgba(0, 0, 0, 0.14);
+  --au-shadow-card: 0px 6px 16px rgba(0, 0, 0, 0.05), 0px 1px 3px rgba(0, 0, 0, 0.03);
+  --au-shadow-chip: 0px 2px 8px rgba(0, 0, 0, 0.05);
+  --au-shadow-pill: 0px 2px 6px rgba(0, 0, 0, 0.05);
+  --au-shadow-sheet: 0px 8px 18px rgba(0, 0, 0, 0.14);
+  --au-shadow: 0px 6px 16px rgba(0, 0, 0, 0.05), 0px 1px 3px rgba(0, 0, 0, 0.03);
+  --au-shadow-pop: 0px 8px 24px rgba(0, 0, 0, 0.14);
+  --au-bg: var(--au-surface-canvas);
+  --au-bg-glow-a: var(--au-effect-glow-a);
+  --au-bg-glow-b: var(--au-effect-glow-b);
+  --au-bg-image: none;
+  --au-panel: var(--au-surface-card);
+  --au-surface2: var(--au-surface-surface2);
+  --au-surface3: var(--au-surface-band);
+  --au-sidebar: var(--au-surface-panel);
+  --au-ink: var(--au-text-primary);
+  --au-sub: var(--au-text-secondary);
+  --au-faint: var(--au-text-muted);
+  --au-line: var(--au-border-subtle);
+  --au-line-strong: var(--au-border-strong);
+  --au-accent: var(--au-accent-primary);
+  --au-accent-hover: var(--au-accent-primary-mid);
+  --au-accent-soft: var(--au-accent-primary-soft);
+  --au-on-accent: var(--au-text-on-solid);
+  --au-ok: #15803D;
+  --au-ok-soft: #E6FAED;
+  --au-warn: var(--au-accent-warning-ink);
+  --au-warn-soft: var(--au-accent-warning-soft);
+  --au-danger: var(--au-accent-danger-ink);
+  --au-danger-soft: var(--au-accent-danger-soft);
+  --au-info: var(--au-accent-info-ink);
+  --au-info-soft: var(--au-accent-info-soft);
+  --au-biz: var(--au-accent-secondary-ink);
+  --au-biz-soft: var(--au-accent-secondary-soft);
+  --au-pin: var(--au-accent-danger-ink);
+  --au-code-bg: var(--au-surface-band);
+  --au-bar-bg: var(--au-surface-toast);
+  --au-bar-ink: #FFFFFF;
+}
+html[data-au-theme="dsh-dark"] {
+  color-scheme: dark;
+  --au-surface-canvas: #151517;
+  --au-surface-canvas-tint-a: #1B1B1C;
+  --au-surface-canvas-tint-b: #1F2229;
+  --au-surface-band: #1B1B1C;
+  --au-surface-panel: #1B1B1C;
+  --au-surface-card: #232324;
+  --au-surface-card-warm: #2C2C2E;
+  --au-surface-surface2: #2C2C2E;
+  --au-surface-soft: #232324;
+  --au-surface-input: #232324;
+  --au-surface-pill: #353638;
+  --au-surface-chip: #2C2C2E;
+  --au-surface-toast: rgba(44, 44, 46, 0.94);
+  --au-surface-scrim: rgba(0, 0, 0, 0.5);
+  --au-text-primary: #F9FAFB;
+  --au-text-secondary: #CFD3D6;
+  --au-text-muted: #ADB2B8;
+  --au-text-on-solid: #0F1115;
+  --au-text-on-soft-accent: #7AAAFF;
+  --au-text-pill: #E3E6EA;
+  --au-border-subtle: #2F3033;
+  --au-border-strong: #3E4045;
+  --au-border-divider: #494B50;
+  --au-border-highlight: #3E4045;
+  --au-border-dashed: #3E4045;
+  --au-border-input: #3E4045;
+  --au-border-focus: #7AAAFF;
+  --au-accent-primary: #F9FAFB;
+  --au-accent-primary-soft: #353638;
+  --au-accent-primary-soft-alt: #2C2C2E;
+  --au-accent-primary-ink: #F9FAFB;
+  --au-accent-primary-mid: #D1D5DB;
+  --au-accent-warning: #F59E0B;
+  --au-accent-warning-soft: #332A1D;
+  --au-accent-warning-soft-alt: #2B241A;
+  --au-accent-warning-ink: #F7AD31;
+  --au-accent-warning-note: #332A1D;
+  --au-accent-danger: #F25A5A;
+  --au-accent-danger-soft: #3E1C1E;
+  --au-accent-danger-soft-alt: #331719;
+  --au-accent-danger-ink: #FCA5A5;
+  --au-accent-danger-muted: #F25A5A;
+  --au-accent-info: #7AAAFF;
+  --au-accent-info-soft: #283142;
+  --au-accent-info-soft-alt: #222938;
+  --au-accent-info-ink: #B7C8FE;
+  --au-accent-info-mid: #5686FE;
+  --au-accent-secondary: #A78BFA;
+  --au-accent-secondary-soft: #2B2340;
+  --au-accent-secondary-soft-alt: #241E36;
+  --au-accent-secondary-ink: #DDD6FE;
+  --au-control-switch-off: #43454A;
+  --au-control-tab-off: #81858C;
+  --au-control-tab-on-bg: #353638;
+  --au-control-bar-track: #2C2C2E;
+  --au-control-grip: #43454A;
+  --au-control-paper-dot: rgba(255, 255, 255, 0);
+  --au-control-blob-dot: rgba(255, 255, 255, 0);
+  --au-effect-glow-a: rgba(0, 0, 0, 0);
+  --au-effect-glow-b: rgba(0, 0, 0, 0);
+  --au-effect-shadow-color: rgba(0, 0, 0, 0.32);
+  --au-effect-shadow-ambient: rgba(0, 0, 0, 0.2);
+  --au-effect-shadow-pop: rgba(0, 0, 0, 0.48);
+  --au-shadow-card: 0px 6px 16px rgba(0, 0, 0, 0.32), 0px 1px 3px rgba(0, 0, 0, 0.2);
+  --au-shadow-chip: 0px 2px 8px rgba(0, 0, 0, 0.32);
+  --au-shadow-pill: 0px 2px 6px rgba(0, 0, 0, 0.32);
+  --au-shadow-sheet: 0px 8px 18px rgba(0, 0, 0, 0.48);
+  --au-shadow: 0px 6px 16px rgba(0, 0, 0, 0.32), 0px 1px 3px rgba(0, 0, 0, 0.2);
+  --au-shadow-pop: 0px 8px 24px rgba(0, 0, 0, 0.48);
+  --au-bg: var(--au-surface-canvas);
+  --au-bg-glow-a: var(--au-effect-glow-a);
+  --au-bg-glow-b: var(--au-effect-glow-b);
+  --au-bg-image: none;
+  --au-panel: var(--au-surface-card);
+  --au-surface2: var(--au-surface-surface2);
+  --au-surface3: var(--au-surface-band);
+  --au-sidebar: var(--au-surface-panel);
+  --au-ink: var(--au-text-primary);
+  --au-sub: var(--au-text-secondary);
+  --au-faint: var(--au-text-muted);
+  --au-line: var(--au-border-subtle);
+  --au-line-strong: var(--au-border-strong);
+  --au-accent: var(--au-accent-primary);
+  --au-accent-hover: var(--au-accent-primary-mid);
+  --au-accent-soft: var(--au-accent-primary-soft);
+  --au-on-accent: var(--au-text-on-solid);
+  --au-ok: #4ED17E;
+  --au-ok-soft: #233C2C;
+  --au-warn: var(--au-accent-warning-ink);
+  --au-warn-soft: var(--au-accent-warning-soft);
+  --au-danger: var(--au-accent-danger-ink);
+  --au-danger-soft: var(--au-accent-danger-soft);
+  --au-info: var(--au-accent-info-ink);
+  --au-info-soft: var(--au-accent-info-soft);
+  --au-biz: var(--au-accent-secondary-ink);
+  --au-biz-soft: var(--au-accent-secondary-soft);
+  --au-pin: var(--au-accent-danger-ink);
+  --au-code-bg: var(--au-surface-band);
+  --au-bar-bg: var(--au-surface-toast);
+  --au-bar-ink: #FFFFFF;
+}
 
-/* 统一主题切换器悬浮胶囊 */
+/* 统一主题切换器悬浮胶囊（3 风格 × 明暗双维分离） */
 .au-theme-fab {
   position: fixed; top: 14px; right: 16px; z-index: 9992;
   display: inline-flex; align-items: center; gap: 6px;
@@ -612,19 +818,34 @@ html[data-au-theme="tech-dark"] {
 .au-theme-fab:hover { border-color: var(--au-accent); transform: translateY(-1px); }
 .au-theme-menu {
   position: fixed; top: 50px; right: 16px; z-index: 9993;
-  min-width: 156px; padding: 6px; border-radius: var(--au-radius-md);
+  min-width: 236px; padding: 10px; border-radius: var(--au-radius-md);
   background: var(--au-panel); color: var(--au-ink);
   border: 1px solid var(--au-line-strong); box-shadow: var(--au-shadow-pop);
-  display: none; flex-direction: column; gap: 4px;
-  font: 500 12.5px/1.3 var(--au-font-sans);
+  display: none; flex-direction: column; gap: 10px;
+  font: 500 12px/1.3 var(--au-font-sans);
 }
 .au-theme-menu.open { display: flex; }
-.au-theme-opt {
-  display: flex; align-items: center; justify-content: space-between; gap: 8px;
-  width: 100%; border: 1px solid transparent; background: transparent;
-  color: var(--au-ink); border-radius: var(--au-radius-sm); padding: 6px 10px;
-  text-align: left; cursor: pointer; font: inherit;
+.au-theme-sec { display: flex; flex-direction: column; gap: 6px; }
+.au-theme-sec-title {
+  font-size: 11px; font-weight: 700; color: var(--au-sub);
+  letter-spacing: 0.4px; padding: 0 2px;
 }
-.au-theme-opt:hover { background: var(--au-surface2); }
-.au-theme-opt.active { background: var(--au-accent-soft); color: var(--au-accent); border-color: var(--au-accent); font-weight: 700; }
+.au-theme-seg {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px;
+  padding: 3px; border-radius: var(--au-radius-sm);
+  background: var(--au-surface2); border: 1px solid var(--au-line);
+}
+.au-theme-opt {
+  display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+  width: 100%; border: 1px solid transparent; background: transparent;
+  color: var(--au-sub); border-radius: var(--au-radius-xs); padding: 6px 6px;
+  text-align: center; cursor: pointer; font: 600 12px/1.2 var(--au-font-sans);
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.au-theme-opt:hover { background: var(--au-panel); color: var(--au-ink); }
+.au-theme-opt.active {
+  background: var(--au-accent-soft); color: var(--au-accent);
+  border-color: var(--au-accent); font-weight: 700;
+}
 @media print { .au-theme-fab, .au-theme-menu { display: none !important; } }

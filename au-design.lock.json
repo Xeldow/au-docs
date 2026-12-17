@@ -13,11 +13,11 @@
     }
   ],
   "designSystemVersion": "0.1.0",
-  "sourceCommit": "73c959e2b8966c1438e97ddf1eb67d39bb94fd9d",
-  "sourceTag": "v0.1.5",
+  "sourceCommit": "0ac99f37561de1f18d0b0b5998acf505c8cbe2e6",
+  "sourceTag": "v0.1.12",
   "stage": "release",
   "managedFiles": {
-    ".vitepress/theme/au-design-managed/au-core-tokens.json": "7300c375a1118035559db85961f7a239f35dc40f7f4947230c6d7673345e0fa5",
-    ".vitepress/theme/au-design-managed/au-tokens.css": "25c03a3d384fad198746cfa412ca8dd1b0f2f0adb9d5527b85b39ed001bead21"
+    ".vitepress/theme/au-design-managed/au-core-tokens.json": "18178a696a41b3c6164a62d8d79cf5d1f4486dcb5916a184a4c21357d323a527",
+    ".vitepress/theme/au-design-managed/au-tokens.css": "142ffbf0a9a26dbb87189336faeeae8d5090ea5ea347bf41f2d1e6ede40ab42c"
   }
 }
