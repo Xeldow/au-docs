@@ -12,6 +12,7 @@ export default defineConfig({
   srcExclude: ['README.md', '_notes/**'], // 维护者说明/运维笔记，不作为站点页面
   // 浏览器标签页图标（favicon）。
   head: [
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     ['link', { rel: 'icon', href: '/favicon.ico' }],
     ['meta', { name: 'robots', content: 'noindex, nofollow' }],
     [
