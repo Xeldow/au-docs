@@ -8,9 +8,9 @@ html.dark[data-au-theme],
 html[data-au-theme="journal-light"],
 html[data-au-theme="journal-dark"],
 html.dark[data-au-theme="journal-dark"],
-html[data-au-theme="tech-light"],
-html[data-au-theme="tech-dark"],
-html.dark[data-au-theme="tech-dark"] {
+html[data-au-theme="dsh-light"],
+html[data-au-theme="dsh-dark"],
+html.dark[data-au-theme="dsh-dark"] {
   /* 字体（全本地字体栈，不依赖外链） */
   --vp-font-family-base: var(--au-font-sans);
   --vp-font-family-mono: var(--au-font-mono);
@@ -205,21 +205,21 @@ html.dark[data-au-theme="journal-dark"] {
   --au-site-canvas-texture-size: 20px 20px;
 }
 
-html[data-au-theme="tech-light"] {
+html[data-au-theme="dsh-light"] {
   --vp-home-hero-name-background: linear-gradient(125deg, var(--au-accent-primary) 0%, var(--au-accent-info) 58%, var(--au-accent-secondary) 100%);
   --au-site-card-radius: var(--au-radius-lg);
-  --au-site-canvas-texture: linear-gradient(to right, var(--au-control-paper-dot) 1px, transparent 1px), linear-gradient(to bottom, var(--au-control-paper-dot) 1px, transparent 1px);
-  --au-site-canvas-texture-size: 28px 28px;
+  --au-site-canvas-texture: none;
+  --au-site-canvas-texture-size: auto;
 }
 
-html[data-au-theme="tech-dark"],
-html.dark[data-au-theme="tech-dark"] {
+html[data-au-theme="dsh-dark"],
+html.dark[data-au-theme="dsh-dark"] {
   --vp-home-hero-name-background: linear-gradient(125deg, var(--au-accent-primary-ink) 0%, var(--au-accent-info) 54%, var(--au-accent-secondary-ink) 100%);
   --vp-nav-bg-color: color-mix(in srgb, var(--au-surface-canvas) 90%, transparent);
   --vp-local-nav-bg-color: color-mix(in srgb, var(--au-surface-canvas) 94%, transparent);
   --au-site-card-radius: var(--au-radius-lg);
-  --au-site-canvas-texture: linear-gradient(to right, var(--au-control-paper-dot) 1px, transparent 1px), linear-gradient(to bottom, var(--au-control-paper-dot) 1px, transparent 1px);
-  --au-site-canvas-texture-size: 28px 28px;
+  --au-site-canvas-texture: none;
+  --au-site-canvas-texture-size: auto;
 }
 
 /* 画布基底与风格纹理 */
@@ -645,6 +645,5 @@ body::before {
   background-color: color-mix(in srgb, var(--au-surface-canvas) 92%, transparent);
   border-top-color: var(--au-border-subtle);
 }
-
 
 

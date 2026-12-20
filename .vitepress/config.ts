@@ -20,7 +20,7 @@ export default defineConfig({
       { id: 'au-theme-init' },
       `(() => {
         try {
-          const fam = localStorage.getItem('au-docs-style-family') === 'tech' ? 'tech' : 'journal';
+          const fam = localStorage.getItem('au-docs-style-family') === 'dsh' ? 'dsh' : 'journal';
           const pref = localStorage.getItem('vitepress-theme-appearance') || 'auto';
           const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
           const isDark = !pref || pref === 'auto' ? prefersDark : pref === 'dark';

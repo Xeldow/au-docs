@@ -2,7 +2,7 @@
 import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
 import { useData } from 'vitepress'
 
-type StyleFamily = 'journal' | 'tech'
+type StyleFamily = 'journal' | 'dsh'
 
 const STORAGE_KEY = 'au-docs-style-family'
 const { isDark } = useData()
@@ -12,7 +12,7 @@ const family = ref<StyleFamily>('journal')
 const mounted = ref(false)
 
 function normalizeFamily(raw: string | null): StyleFamily {
-  return raw === 'tech' ? 'tech' : 'journal'
+  return raw === 'dsh' ? 'dsh' : 'journal'
 }
 
 function applyThemeAttributes(nextFamily: StyleFamily, dark: boolean) {
@@ -34,7 +34,7 @@ function persistFamily(nextFamily: StyleFamily) {
 }
 
 function toggleFamily() {
-  const next: StyleFamily = family.value === 'journal' ? 'tech' : 'journal'
+  const next: StyleFamily = family.value === 'journal' ? 'dsh' : 'journal'
   family.value = next
   persistFamily(next)
   applyThemeAttributes(next, isDark.value)
@@ -78,9 +78,9 @@ watch(
   { flush: 'post' }
 )
 
-const currentLabel = computed(() => (family.value === 'tech' ? '蓝科技' : '手账'))
+const currentLabel = computed(() => (family.value === 'dsh' ? 'DSH' : '手账'))
 const switchTitle = computed(() =>
-  family.value === 'tech' ? '当前：蓝科技风格，点击切换为手账风格' : '当前：手账风格，点击切换为蓝科技风格'
+  family.value === 'dsh' ? '当前：DSH 风格，点击切换为手账风格' : '当前：手账风格，点击切换为 DSH 风格'
 )
 </script>
 
@@ -94,7 +94,7 @@ const switchTitle = computed(() =>
       :data-au-family="family"
       :title="switchTitle"
       :aria-label="switchTitle"
-      :aria-pressed="family === 'tech'"
+      :aria-pressed="family === 'dsh'"
       @click="toggleFamily"
     >
       <span class="au-style-switch-dot" aria-hidden="true" />
@@ -115,8 +115,8 @@ const switchTitle = computed(() =>
         fill="none"
         aria-hidden="true"
       >
-        <path d="M8 1.8l5.2 3v6.4L8 14.2l-5.2-3V4.8L8 1.8z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
-        <circle cx="8" cy="8" r="2" fill="currentColor" />
+        <rect x="2.6" y="2.6" width="10.8" height="10.8" rx="3" stroke="currentColor" stroke-width="1.4" />
+        <circle cx="8" cy="8" r="2.1" fill="currentColor" />
       </svg>
       <span class="au-style-switch-text">{{ currentLabel }}</span>
     </button>
