@@ -1247,17 +1247,17 @@
       },
       "surface": {
         "canvas": {
-          "hex": "#1A1614",
-          "argb": "0xFF1A1614",
-          "css": "#1A1614",
+          "hex": "#17161A",
+          "argb": "0xFF17161A",
+          "css": "#17161A",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
-              0.101961,
+              0.090196,
               0.086275,
-              0.078431
+              0.101961
             ],
-            "hex": "#1A1614"
+            "hex": "#17161A"
           }
         },
         "canvasTintA": {
@@ -1289,217 +1289,217 @@
           }
         },
         "band": {
-          "hex": "#231E1A",
-          "argb": "0xFF231E1A",
-          "css": "#231E1A",
+          "hex": "#201E24",
+          "argb": "0xFF201E24",
+          "css": "#201E24",
+          "srgb": {
+            "colorSpace": "srgb",
+            "components": [
+              0.12549,
+              0.117647,
+              0.141176
+            ],
+            "hex": "#201E24"
+          }
+        },
+        "panel": {
+          "hex": "#151418",
+          "argb": "0xFF151418",
+          "css": "#151418",
+          "srgb": {
+            "colorSpace": "srgb",
+            "components": [
+              0.082353,
+              0.078431,
+              0.094118
+            ],
+            "hex": "#151418"
+          }
+        },
+        "card": {
+          "hex": "#232026",
+          "argb": "0xFF232026",
+          "css": "#232026",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
               0.137255,
-              0.117647,
-              0.101961
-            ],
-            "hex": "#231E1A"
-          }
-        },
-        "panel": {
-          "hex": "#171412",
-          "argb": "0xFF171412",
-          "css": "#171412",
-          "srgb": {
-            "colorSpace": "srgb",
-            "components": [
-              0.090196,
-              0.078431,
-              0.070588
-            ],
-            "hex": "#171412"
-          }
-        },
-        "card": {
-          "hex": "#25201C",
-          "argb": "0xFF25201C",
-          "css": "#25201C",
-          "srgb": {
-            "colorSpace": "srgb",
-            "components": [
-              0.145098,
               0.12549,
-              0.109804
+              0.14902
             ],
-            "hex": "#25201C"
+            "hex": "#232026"
           }
         },
         "cardWarm": {
-          "hex": "#25201C",
-          "argb": "0xFF25201C",
-          "css": "#25201C",
+          "hex": "#232026",
+          "argb": "0xFF232026",
+          "css": "#232026",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
-              0.145098,
+              0.137255,
               0.12549,
-              0.109804
+              0.14902
             ],
-            "hex": "#25201C"
+            "hex": "#232026"
           }
         },
         "surface2": {
-          "hex": "#241F1B",
-          "argb": "0xFF241F1B",
-          "css": "#241F1B",
-          "srgb": {
-            "colorSpace": "srgb",
-            "components": [
-              0.141176,
-              0.121569,
-              0.105882
-            ],
-            "hex": "#241F1B"
-          }
-        },
-        "soft": {
-          "hex": "#201B18",
-          "argb": "0xFF201B18",
-          "css": "#201B18",
-          "srgb": {
-            "colorSpace": "srgb",
-            "components": [
-              0.12549,
-              0.105882,
-              0.094118
-            ],
-            "hex": "#201B18"
-          }
-        },
-        "input": {
-          "hex": "#221D19",
-          "argb": "0xFF221D19",
-          "css": "#221D19",
+          "hex": "#221F26",
+          "argb": "0xFF221F26",
+          "css": "#221F26",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
               0.133333,
-              0.113725,
-              0.098039
+              0.121569,
+              0.14902
             ],
-            "hex": "#221D19"
+            "hex": "#221F26"
+          }
+        },
+        "soft": {
+          "hex": "#1D1B20",
+          "argb": "0xFF1D1B20",
+          "css": "#1D1B20",
+          "srgb": {
+            "colorSpace": "srgb",
+            "components": [
+              0.113725,
+              0.105882,
+              0.12549
+            ],
+            "hex": "#1D1B20"
+          }
+        },
+        "input": {
+          "hex": "#1E1C22",
+          "argb": "0xFF1E1C22",
+          "css": "#1E1C22",
+          "srgb": {
+            "colorSpace": "srgb",
+            "components": [
+              0.117647,
+              0.109804,
+              0.133333
+            ],
+            "hex": "#1E1C22"
           }
         },
         "pill": {
-          "hex": "#29231E",
-          "argb": "0xFF29231E",
-          "css": "#29231E",
+          "hex": "#29262E",
+          "argb": "0xFF29262E",
+          "css": "#29262E",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
               0.160784,
-              0.137255,
-              0.117647
+              0.14902,
+              0.180392
             ],
-            "hex": "#29231E"
+            "hex": "#29262E"
           }
         },
         "chip": {
-          "hex": "#26201C",
-          "argb": "0xFF26201C",
-          "css": "#26201C",
+          "hex": "#252229",
+          "argb": "0xFF252229",
+          "css": "#252229",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
-              0.14902,
-              0.12549,
-              0.109804
+              0.145098,
+              0.133333,
+              0.160784
             ],
-            "hex": "#26201C"
+            "hex": "#252229"
           }
         },
         "toast": {
-          "hex": "#2E2722EB",
-          "argb": "0xEB2E2722",
-          "css": "rgba(46, 39, 34, 0.922)",
+          "hex": "#2D2933EB",
+          "argb": "0xEB2D2933",
+          "css": "rgba(45, 41, 51, 0.922)",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
-              0.180392,
-              0.152941,
-              0.133333
+              0.176471,
+              0.160784,
+              0.2
             ],
-            "hex": "#2E2722",
+            "hex": "#2D2933",
             "alpha": 0.921569
           }
         },
         "scrim": {
-          "hex": "#0A080780",
-          "argb": "0x800A0807",
-          "css": "rgba(10, 8, 7, 0.502)",
+          "hex": "#09080C80",
+          "argb": "0x8009080C",
+          "css": "rgba(9, 8, 12, 0.502)",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
-              0.039216,
+              0.035294,
               0.031373,
-              0.027451
+              0.047059
             ],
-            "hex": "#0A0807",
+            "hex": "#09080C",
             "alpha": 0.501961
           }
         }
       },
       "text": {
         "primary": {
-          "hex": "#F2EAE0",
-          "argb": "0xFFF2EAE0",
-          "css": "#F2EAE0",
+          "hex": "#F2ECF0",
+          "argb": "0xFFF2ECF0",
+          "css": "#F2ECF0",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
               0.94902,
-              0.917647,
-              0.878431
+              0.92549,
+              0.941176
             ],
-            "hex": "#F2EAE0"
+            "hex": "#F2ECF0"
           }
         },
         "secondary": {
-          "hex": "#A89B8E",
-          "argb": "0xFFA89B8E",
-          "css": "#A89B8E",
+          "hex": "#A69FA9",
+          "argb": "0xFFA69FA9",
+          "css": "#A69FA9",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
-              0.658824,
-              0.607843,
-              0.556863
+              0.65098,
+              0.623529,
+              0.662745
             ],
-            "hex": "#A89B8E"
+            "hex": "#A69FA9"
           }
         },
         "muted": {
-          "hex": "#7D7165",
-          "argb": "0xFF7D7165",
-          "css": "#7D7165",
+          "hex": "#7C7682",
+          "argb": "0xFF7C7682",
+          "css": "#7C7682",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
-              0.490196,
-              0.443137,
-              0.396078
+              0.486275,
+              0.462745,
+              0.509804
             ],
-            "hex": "#7D7165"
+            "hex": "#7C7682"
           }
         },
         "onSolid": {
-          "hex": "#1A1614",
-          "argb": "0xFF1A1614",
-          "css": "#1A1614",
+          "hex": "#17161A",
+          "argb": "0xFF17161A",
+          "css": "#17161A",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
-              0.101961,
+              0.090196,
               0.086275,
-              0.078431
+              0.101961
             ],
-            "hex": "#1A1614"
+            "hex": "#17161A"
           }
         },
         "onSoftAccent": {
@@ -1517,103 +1517,103 @@
           }
         },
         "pill": {
-          "hex": "#D9CBB8",
-          "argb": "0xFFD9CBB8",
-          "css": "#D9CBB8",
+          "hex": "#DAD2DE",
+          "argb": "0xFFDAD2DE",
+          "css": "#DAD2DE",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
-              0.85098,
-              0.796078,
-              0.721569
+              0.854902,
+              0.823529,
+              0.870588
             ],
-            "hex": "#D9CBB8"
+            "hex": "#DAD2DE"
           }
         }
       },
       "border": {
         "subtle": {
-          "hex": "#352E28",
-          "argb": "0xFF352E28",
-          "css": "#352E28",
+          "hex": "#302C36",
+          "argb": "0xFF302C36",
+          "css": "#302C36",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
-              0.207843,
-              0.180392,
-              0.156863
+              0.188235,
+              0.172549,
+              0.211765
             ],
-            "hex": "#352E28"
+            "hex": "#302C36"
           }
         },
         "strong": {
-          "hex": "#3A322B",
-          "argb": "0xFF3A322B",
-          "css": "#3A322B",
+          "hex": "#38333F",
+          "argb": "0xFF38333F",
+          "css": "#38333F",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
-              0.227451,
-              0.196078,
-              0.168627
+              0.219608,
+              0.2,
+              0.247059
             ],
-            "hex": "#3A322B"
+            "hex": "#38333F"
           }
         },
         "divider": {
-          "hex": "#423931",
-          "argb": "0xFF423931",
-          "css": "#423931",
+          "hex": "#3F3947",
+          "argb": "0xFF3F3947",
+          "css": "#3F3947",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
-              0.258824,
+              0.247059,
               0.223529,
-              0.192157
+              0.278431
             ],
-            "hex": "#423931"
+            "hex": "#3F3947"
           }
         },
         "highlight": {
-          "hex": "#3A322B",
-          "argb": "0xFF3A322B",
-          "css": "#3A322B",
+          "hex": "#38333F",
+          "argb": "0xFF38333F",
+          "css": "#38333F",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
-              0.227451,
-              0.196078,
-              0.168627
+              0.219608,
+              0.2,
+              0.247059
             ],
-            "hex": "#3A322B"
+            "hex": "#38333F"
           }
         },
         "dashed": {
-          "hex": "#4A4037",
-          "argb": "0xFF4A4037",
-          "css": "#4A4037",
+          "hex": "#484152",
+          "argb": "0xFF484152",
+          "css": "#484152",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
-              0.290196,
-              0.25098,
-              0.215686
+              0.282353,
+              0.254902,
+              0.321569
             ],
-            "hex": "#4A4037"
+            "hex": "#484152"
           }
         },
         "input": {
-          "hex": "#403730",
-          "argb": "0xFF403730",
-          "css": "#403730",
+          "hex": "#3E3846",
+          "argb": "0xFF3E3846",
+          "css": "#3E3846",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
-              0.25098,
-              0.215686,
-              0.188235
+              0.243137,
+              0.219608,
+              0.27451
             ],
-            "hex": "#403730"
+            "hex": "#3E3846"
           }
         },
         "focus": {
@@ -1971,31 +1971,31 @@
       },
       "control": {
         "switchOff": {
-          "hex": "#3A322B",
-          "argb": "0xFF3A322B",
-          "css": "#3A322B",
+          "hex": "#38333F",
+          "argb": "0xFF38333F",
+          "css": "#38333F",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
-              0.227451,
-              0.196078,
-              0.168627
+              0.219608,
+              0.2,
+              0.247059
             ],
-            "hex": "#3A322B"
+            "hex": "#38333F"
           }
         },
         "tabOff": {
-          "hex": "#83776B",
-          "argb": "0xFF83776B",
-          "css": "#83776B",
+          "hex": "#827B8A",
+          "argb": "0xFF827B8A",
+          "css": "#827B8A",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
-              0.513725,
-              0.466667,
-              0.419608
+              0.509804,
+              0.482353,
+              0.541176
             ],
-            "hex": "#83776B"
+            "hex": "#827B8A"
           }
         },
         "tabOnBg": {
@@ -2028,123 +2028,123 @@
           }
         },
         "grip": {
-          "hex": "#4A4037",
-          "argb": "0xFF4A4037",
-          "css": "#4A4037",
+          "hex": "#484152",
+          "argb": "0xFF484152",
+          "css": "#484152",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
-              0.290196,
-              0.25098,
-              0.215686
+              0.282353,
+              0.254902,
+              0.321569
             ],
-            "hex": "#4A4037"
+            "hex": "#484152"
           }
         },
         "paperDot": {
-          "hex": "#D6B99B1A",
-          "argb": "0x1AD6B99B",
-          "css": "rgba(214, 185, 155, 0.102)",
+          "hex": "#E8E0F000",
+          "argb": "0x00E8E0F0",
+          "css": "rgba(232, 224, 240, 0)",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
-              0.839216,
-              0.72549,
-              0.607843
+              0.909804,
+              0.878431,
+              0.941176
             ],
-            "hex": "#D6B99B",
-            "alpha": 0.101961
+            "hex": "#E8E0F0",
+            "alpha": 0.0
           }
         },
         "blobDot": {
-          "hex": "#D6B99B17",
-          "argb": "0x17D6B99B",
-          "css": "rgba(214, 185, 155, 0.09)",
+          "hex": "#E8E0F000",
+          "argb": "0x00E8E0F0",
+          "css": "rgba(232, 224, 240, 0)",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
-              0.839216,
-              0.72549,
-              0.607843
+              0.909804,
+              0.878431,
+              0.941176
             ],
-            "hex": "#D6B99B",
-            "alpha": 0.090196
+            "hex": "#E8E0F0",
+            "alpha": 0.0
           }
         }
       },
       "effect": {
         "glowA": {
-          "hex": "#F4CA644D",
-          "argb": "0x4DF4CA64",
-          "css": "rgba(244, 202, 100, 0.302)",
+          "hex": "#EECC941F",
+          "argb": "0x1FEECC94",
+          "css": "rgba(238, 204, 148, 0.122)",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
-              0.956863,
-              0.792157,
-              0.392157
+              0.933333,
+              0.8,
+              0.580392
             ],
-            "hex": "#F4CA64",
-            "alpha": 0.301961
+            "hex": "#EECC94",
+            "alpha": 0.121569
           }
         },
         "glowB": {
-          "hex": "#B69EE34D",
-          "argb": "0x4DB69EE3",
-          "css": "rgba(182, 158, 227, 0.302)",
+          "hex": "#A892D621",
+          "argb": "0x21A892D6",
+          "css": "rgba(168, 146, 214, 0.129)",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
-              0.713725,
-              0.619608,
-              0.890196
+              0.658824,
+              0.572549,
+              0.839216
             ],
-            "hex": "#B69EE3",
-            "alpha": 0.301961
+            "hex": "#A892D6",
+            "alpha": 0.129412
           }
         },
         "shadowColor": {
-          "hex": "#0806054D",
-          "argb": "0x4D080605",
-          "css": "rgba(8, 6, 5, 0.302)",
+          "hex": "#08060C4D",
+          "argb": "0x4D08060C",
+          "css": "rgba(8, 6, 12, 0.302)",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
               0.031373,
               0.023529,
-              0.019608
+              0.047059
             ],
-            "hex": "#080605",
+            "hex": "#08060C",
             "alpha": 0.301961
           }
         },
         "shadowAmbient": {
-          "hex": "#08060559",
-          "argb": "0x59080605",
-          "css": "rgba(8, 6, 5, 0.349)",
+          "hex": "#08060C59",
+          "argb": "0x5908060C",
+          "css": "rgba(8, 6, 12, 0.349)",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
               0.031373,
               0.023529,
-              0.019608
+              0.047059
             ],
-            "hex": "#080605",
+            "hex": "#08060C",
             "alpha": 0.34902
           }
         },
         "shadowPop": {
-          "hex": "#08060566",
-          "argb": "0x66080605",
-          "css": "rgba(8, 6, 5, 0.4)",
+          "hex": "#08060C66",
+          "argb": "0x6608060C",
+          "css": "rgba(8, 6, 12, 0.4)",
           "srgb": {
             "colorSpace": "srgb",
             "components": [
               0.031373,
               0.023529,
-              0.019608
+              0.047059
             ],
-            "hex": "#080605",
+            "hex": "#08060C",
             "alpha": 0.4
           }
         }
