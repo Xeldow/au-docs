@@ -56,6 +56,9 @@
   --au-icon-dot-size: 30px;
   --au-switch-width: 40px;
   --au-switch-height: 22px;
+  --au-modal-max-width-sm: 360px;
+  --au-modal-max-width-md: 520px;
+  --au-sheet-max-width: 560px;
   --au-font-title: 17px;
   --au-font-large: 16px;
   --au-font-body: 14px;
